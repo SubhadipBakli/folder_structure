@@ -1,0 +1,1 @@
+CREATE extension if not EXISTS "pgcrypto"; 
